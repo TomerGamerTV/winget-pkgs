@@ -1,0 +1,19 @@
+PackageIdentifier: Goversoft.PrivaZer
+PackageVersion: 4.0.114.0
+PackageLocale: en-US
+Publisher: Goversoft LLC
+PublisherUrl: https://privazer.com
+PublisherSupportUrl: https://privazer.com/en/support.php
+PackageName: PrivaZer
+PackageUrl: https://privazer.com
+License: Proprietary
+LicenseUrl: https://privazer.com/en/company.php#privacy-policy
+ShortDescription: PrivaZer is a free PC cleaner and privacy tool that cleans and removes unwanted traces of your past activities.
+Description: PrivaZer is a free PC cleaner and privacy tool that cleans and removes unwanted traces of your past activities. It helps you to master your security and freedom, by cleaning your PC and external devices, and preventing recovery of your activities.
+Tags:
+- privacy
+- cleaner
+- security
+- optimization
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
