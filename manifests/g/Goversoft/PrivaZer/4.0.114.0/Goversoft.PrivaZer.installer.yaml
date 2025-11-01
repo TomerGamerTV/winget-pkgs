@@ -1,0 +1,12 @@
+PackageIdentifier: Goversoft.PrivaZer
+PackageVersion: 4.0.114.0
+InstallerType: exe
+Installers:
+- Architecture: x86
+  InstallerUrl: https://privazer.com/en/PrivaZer_free.exe
+  InstallerSha256: 11078B585F60FD0B142CA198F23D344E5EEAB3C39C726A53F49F1CCBA2D70780
+  InstallerSwitches:
+    Silent: -silent
+    SilentWithProgress: -silent
+ManifestType: installer
+ManifestVersion: 1.6.0
